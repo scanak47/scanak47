@@ -13,6 +13,7 @@
 - 🐍 Exercícios de Python — Cálculos, IMC, IPTU, ICMS e condicionais.
 - 📊 VBA no Excel — Automações: formulários, login, cálculo de frete e cadastro de clientes.
 - 🛸 Projeto — Operação Prato — Pesquisa histórica sobre OVNIs no Brasil e a Operação Prato (FAB, 1977–1978).
+- 🏥 CuidaLar — Saúde em Casa — Projeto Android de marketplace de saúde domiciliar que conecta clientes a profissionais, com cadastro, busca, chat, avaliações, assinatura e painel administrativo. Utiliza Firebase/Firestore, Cloudflare Worker e Mercado Pago, com política de privacidade, exclusão de conta e testes de interface e pagamento. Em preparação para a Google Play, incluindo a organização de teste fechado com 12 testadores por 14 dias.
 
 ## 📫 Onde me encontrar
 - LinkedIn: https://www.linkedin.com/in/diego-januário-lemos-241a48a8
